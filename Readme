@@ -1,0 +1,18 @@
+tep 1: Clone the Strapi repository (Done)
+The original Strapi repository was cloned successfully.
+ 
+Step 2: Run Strapi locally (Done)
+Strapi was installed and executed on the local system.
+ 
+Step 3: Explore the project folder structure (Done)
+All major folders such as config, src, and public were explored to understand the structure.
+ 
+Step 4: Start the Admin Panel (Done)
+The Strapi admin panel was launched and accessed successfully.
+ 
+Step 5: Create a sample content type (Done)
+A sample collection type was created inside Strapi for testing and configuration.
+ 
+Status: Completed
+
+Loom Link:https://www.loom.com/share/58668e5455ec44a6bf0284dbb3fd24ec
